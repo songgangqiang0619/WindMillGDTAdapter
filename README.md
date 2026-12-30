@@ -1,4 +1,4 @@
-# WindMillGDTAdapter-spm
+# WindMillGDTAdapter
 
 Private internal RC, not production-approved. Tencent GDT runtime 4.16.10.
 Unofficial SPM packaging, not a Tencent official Swift package.
