@@ -1,0 +1,20 @@
+{
+  "package": {
+    "arm64_simulator": true,
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/product/sha256/a9b680cdcef8442f980e2e54c8665343a5eb9deef4b7f134b134c76cfab2d25a/WindMillGDTAdapter.xcframework.zip",
+    "filename": "WindMillGDTAdapter.xcframework.zip",
+    "files": {
+      "Package.swift": "23546d6016ffd32cb07ec47e3ebf0eae85f4c54b1f141f4b94c3a6c8fb0ccaaf",
+      "Sources/GDTAdapterSupport/Support.swift": "4a839ceb8b82cb45ec52089c2029ec9ebee156a9808442b40fe8e2dea5bcb90c"
+    },
+    "product": "GDTAdapter",
+    "repo": "WindMillGDTAdapter",
+    "sha256": "a9b680cdcef8442f980e2e54c8665343a5eb9deef4b7f134b134c76cfab2d25a",
+    "tag": "5.12.2",
+    "url": "https://github.com/songgangqiang0619/WindMillGDTAdapter.git"
+  },
+  "plan_sha256": "9695be3ed652d616a545a7060e43fd2dfa6b2097b184eff4d3b303b9510d0207",
+  "sdk_version": "5.12.1",
+  "source_commit": "0dbfdd1159ff67c3616dd6c72ae6413a581d7cad",
+  "status": "product"
+}

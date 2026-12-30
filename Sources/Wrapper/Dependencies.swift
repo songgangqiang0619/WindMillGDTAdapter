@@ -1,3 +1,0 @@
-import WindMillGDTAdapter
-import WindMillSDK
-import GDTMobSDK

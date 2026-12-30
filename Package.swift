@@ -1,15 +1,22 @@
-// swift-tools-version:5.7
+// swift-tools-version:5.9
 import PackageDescription
-let package = Package(name: "WindMillGDTAdapter", platforms: [.iOS(.v13)],
-    products: [.library(name: "WindMillGDTAdapter", targets: ["WindMillGDTAdapterPackage"])],
+
+let package = Package(
+    name: "WindMillGDTAdapter",
+    platforms: [.iOS("12.0")],
+    products: [
+        .library(name: "GDTAdapter", targets: ["GDTAdapterSupport"])
+    ],
     dependencies: [
-        .package(url: "https://github.com/songgangqiang0619/GDTMobSDK-spm.git", exact: "4.16.10-rc.1"),
-        .package(url: "https://github.com/songgangqiang0619/WindMillSDK.git", exact: "5.10.0-rc.1")
-    ], targets: [
-        .binaryTarget(name: "WindMillGDTAdapter", url: "https://sdkres.sigmob.cn/specs/WindMillGDTAdapter/5.10.0-rc.1/SDK.zip", checksum: "c612c976aa88f63947f0e45889a3df0c40399deb55e3f3d4fc4967501de43856"),
-        .target(name: "WindMillGDTAdapterPackage", dependencies: [
+        .package(url: "https://github.com/songgangqiang0619/WindMillSDK.git", exact: "5.12.2"),
+        .package(url: "https://github.com/GDT-Mobile-SDK/GDTMobSDK-Swift-Package.git", exact: "4.16.20")
+    ],
+    targets: [
+        .binaryTarget(name: "WindMillGDTAdapter", url: "https://sdkres.sigmob.cn/ToBid/ios/spm/product/sha256/a9b680cdcef8442f980e2e54c8665343a5eb9deef4b7f134b134c76cfab2d25a/WindMillGDTAdapter.xcframework.zip", checksum: "a9b680cdcef8442f980e2e54c8665343a5eb9deef4b7f134b134c76cfab2d25a"),
+        .target(name: "GDTAdapterSupport", dependencies: [
             .target(name: "WindMillGDTAdapter"),
-            .product(name: "WindMillSDK", package: "windmillsdk"),
-            .product(name: "GDTMobSDK", package: "gdtmobsdk-spm")
-        ], path: "Sources/Wrapper")
-    ])
+            .product(name: "ToBidSDK", package: "windmillsdk"),
+            .product(name: "GDTMobSDK", package: "gdtmobsdk-swift-package")
+        ])
+    ]
+)
